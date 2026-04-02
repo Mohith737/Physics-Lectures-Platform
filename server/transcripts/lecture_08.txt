@@ -1,0 +1,64 @@
+Lecture 8: Quantum Harmonic Oscillator
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:18:20] Why the Harmonic Oscillator Matters
+
+The quantum harmonic oscillator is arguably the single most important
+problem in quantum mechanics.
+
+Any potential V(x) near a stable equilibrium point x0 can be expanded:
+V(x) ~ V(x0) + (1/2) V''(x0) (x - x0)^2 + ...
+
+The leading nontrivial term is quadratic — a harmonic oscillator with
+omega = sqrt(V''(x0)/m). So for small oscillations about any equilibrium,
+the system is approximately a harmonic oscillator.
+
+Examples: vibrations of atoms in molecules and solids, electromagnetic
+field modes, phonons, photons, and all bosonic excitations in quantum
+field theory.
+
+[00:18:20 - 00:38:20] Power Series Solution
+
+We solve the harmonic oscillator equation using the power series method.
+
+Introduce the dimensionless variable xi = sqrt(m omega / hbar) x.
+The equation becomes: d^2 phi / d xi^2 = (xi^2 - K) phi
+where K = 2E / (hbar omega).
+
+Write phi(xi) = h(xi) e^(-xi^2/2) and find the equation for h(xi):
+h'' - 2 xi h' + (K - 1) h = 0
+
+Expand h(xi) as a power series and find the recursion relation:
+a_{j+2} = (2j + 1 - K) / ((j + 1)(j + 2)) * a_j
+
+For normalizability, the series must terminate:
+K = 2n + 1, giving E_n = (n + 1/2) hbar omega
+
+The terminating polynomials are the Hermite polynomials H_n(xi).
+
+[00:38:20 - 00:58:20] Wavefunctions and Nodes
+
+The normalized wavefunctions are:
+phi_n(x) = (m omega / (pi hbar))^(1/4) (1 / sqrt(2^n n!)) H_n(xi) e^(-xi^2/2)
+
+The first few Hermite polynomials:
+H_0 = 1, H_1 = 2xi, H_2 = 4xi^2 - 2, H_3 = 8xi^3 - 12xi
+
+Properties: phi_n has exactly n nodes, parity (-1)^n, and extends
+beyond the classical turning points.
+
+[00:58:20 - 01:21:00] Expectation Values and Classical Comparison
+
+For the nth energy eigenstate:
+<x> = 0, <p> = 0 (by symmetry)
+<T> = <V> = E_n / 2 (virial theorem)
+
+The classical oscillator spends more time near the turning points.
+For the ground state, the quantum probability is highest at the center.
+For large n, the quantum distribution resembles the classical one
+(correspondence principle).
+
+The probability of finding the particle outside the classical turning
+points is about 16% for the ground state.
+
+Next time: the elegant algebraic approach using ladder operators.

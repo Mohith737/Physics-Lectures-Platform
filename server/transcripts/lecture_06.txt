@@ -1,0 +1,85 @@
+Lecture 6: Time Evolution and the Schrodinger Equation
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:16:40] Setting Up Boundary Conditions
+
+Today we solve the Schrodinger equation for the first time. We start
+with the simplest case: a particle confined to a box.
+
+Before diving in, let's discuss boundary conditions. The wavefunction
+and its derivative must be continuous everywhere (except where the
+potential is infinite). Also, the wavefunction must be normalizable,
+which means it must go to zero as x goes to infinity (for bound states).
+
+For bound states (particle confined to a region), the allowed energies
+are discrete — they are quantized. Only certain values of E give
+acceptable solutions. This is the origin of quantum mechanics' name.
+
+The procedure for solving any bound-state problem:
+1. Write down the time-independent Schrodinger equation.
+2. Solve the differential equation in each region.
+3. Apply boundary conditions.
+4. Determine the allowed energies.
+
+[00:16:40 - 00:36:40] The Infinite Square Well
+
+The infinite square well (particle in a box) has potential:
+V(x) = 0 for 0 < x < L
+V(x) = infinity otherwise
+
+Inside the well, the Schrodinger equation becomes:
+-(hbar^2/2m) d^2 phi/dx^2 = E phi
+
+General solution inside the well:
+phi(x) = A sin(kx) + B cos(kx)
+
+Boundary conditions: phi(0) = 0 and phi(L) = 0.
+
+From phi(0) = 0: B = 0, so phi(x) = A sin(kx).
+From phi(L) = 0: sin(kL) = 0, so kL = n pi (n = 1, 2, 3, ...).
+
+The quantized energies are:
+E_n = (n^2 pi^2 hbar^2) / (2 m L^2), n = 1, 2, 3, ...
+
+Key observations:
+- The lowest energy E_1 is not zero. This is the zero-point energy.
+- Energies grow as n^2.
+- The spacing between levels increases with n.
+
+[00:36:40 - 00:56:40] Energy Eigenfunctions and Orthonormality
+
+The normalized energy eigenfunctions are:
+phi_n(x) = sqrt(2/L) sin(n pi x / L)
+
+These functions form a complete orthonormal set:
+integral_0^L phi_m(x) phi_n(x) dx = delta_mn
+
+Properties of the eigenfunctions:
+- phi_n has (n - 1) nodes (zeros inside the well).
+- Higher energy states oscillate more rapidly.
+- Each phi_n has a definite parity under reflection about the center.
+
+The completeness relation means any function f(x) on [0, L] can be
+expanded as a Fourier sine series:
+f(x) = sum_n c_n phi_n(x)
+where c_n = integral_0^L phi_n(x) f(x) dx
+
+[00:56:40 - 01:22:19] General Time Evolution
+
+The general solution to the time-dependent Schrodinger equation for the
+infinite square well is:
+psi(x, t) = sum_n c_n sqrt(2/L) sin(n pi x / L) e^(-i E_n t / hbar)
+
+Given an initial state psi(x, 0), we find the coefficients:
+c_n = sqrt(2/L) integral_0^L sin(n pi x / L) psi(x, 0) dx
+
+The probability density generally oscillates in time, unlike the
+stationary states.
+
+Example: an equal superposition of the first two energy eigenstates:
+psi(x, 0) = (1/sqrt(2))(phi_1(x) + phi_2(x))
+
+The probability density sloshes back and forth in the well with angular
+frequency omega = (E_2 - E_1)/hbar.
+
+Next time: the finite square well and quantum tunneling.

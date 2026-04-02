@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: quantum_bootcamp
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  api:
+    build: ./server
+    environment:
+      ENV: development
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/quantum_bootcamp
+      SECRET_KEY: quantum-bootcamp-secret-change-in-prod
+      RESOURCES_DIR: /app/resources
+      TRANSCRIPTS_DIR: /app/transcripts
+    volumes:
+      - ./resources:/app/resources:ro
+      - ./server/transcripts:/app/transcripts:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+
+  client:
+    build: ./client
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  postgres_data:

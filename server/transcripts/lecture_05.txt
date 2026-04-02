@@ -1,0 +1,84 @@
+Lecture 5: Operators and the Schrodinger Equation
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:18:20] Linear Operators
+
+Today we develop the operator formalism more carefully.
+
+An operator A_hat is a mathematical object that acts on a function and
+produces another function. In quantum mechanics, every physical observable
+corresponds to an operator.
+
+Key operators:
+- Position: x_hat psi(x) = x psi(x)  (just multiply by x)
+- Momentum: p_hat psi(x) = -i hbar d psi/dx
+- Kinetic energy: T_hat = p_hat^2 / (2m) = -(hbar^2 / 2m) d^2/dx^2
+- Potential energy: V_hat psi(x) = V(x) psi(x)
+- Hamiltonian: H_hat = T_hat + V_hat
+
+Operators in quantum mechanics must be linear:
+A_hat (alpha psi + beta phi) = alpha A_hat psi + beta A_hat phi
+
+This linearity is intimately connected to the superposition principle.
+
+[00:18:20 - 00:38:20] Hermitian Operators and Real Eigenvalues
+
+For an operator to represent a physical observable, it must be Hermitian
+(self-adjoint). A Hermitian operator satisfies:
+<phi|A|psi> = <A phi|psi>
+
+Why must observables be Hermitian? Because Hermitian operators have two
+crucial properties:
+
+1. Their eigenvalues are real. Since measurement results must be real
+   numbers, this is essential.
+
+2. Eigenstates corresponding to different eigenvalues are orthogonal.
+   If A|a> = a|a> and A|b> = b|b> with a != b, then <a|b> = 0.
+
+The eigenstates of a Hermitian operator form a complete orthonormal set.
+Any state can be expanded as:
+|psi> = sum_n c_n |a_n>
+
+where c_n = <a_n|psi> and |c_n|^2 is the probability of measuring the
+value a_n.
+
+[00:38:20 - 00:58:20] The Commutator and the Uncertainty Principle
+
+The commutator of two operators A and B is defined as:
+[A, B] = AB - BA
+
+If [A, B] = 0, the operators commute (you can measure both simultaneously).
+If [A, B] != 0, they don't commute (you cannot measure both precisely).
+
+The fundamental commutation relation of quantum mechanics is:
+[x_hat, p_hat] = i hbar
+
+This commutation relation is the mathematical origin of the uncertainty
+principle. The generalized uncertainty principle states:
+sigma_A * sigma_B >= |<[A, B]>| / 2
+
+For x and p: sigma_x * sigma_p >= hbar/2.
+
+[00:58:20 - 01:23:14] The Time-Independent Schrodinger Equation
+
+The time-independent Schrodinger equation is the eigenvalue equation for
+the Hamiltonian:
+H_hat phi_n(x) = E_n phi_n(x)
+
+or explicitly:
+-(hbar^2/2m) d^2 phi_n/dx^2 + V(x) phi_n(x) = E_n phi_n(x)
+
+The solutions phi_n(x) are energy eigenstates (stationary states), and
+E_n are the allowed energies.
+
+Properties of the energy eigenstates:
+1. They form a complete set: any state can be written as psi = sum c_n phi_n.
+2. They are orthonormal: integral phi_m* phi_n dx = delta_mn.
+3. The time evolution is simple: psi_n(x,t) = phi_n(x) e^(-iE_n t/hbar).
+
+The general solution:
+psi(x, t) = sum_n c_n phi_n(x) e^(-iE_n t/hbar)
+
+Next time: we solve the time-independent Schrodinger equation for specific
+potentials, starting with the infinite square well.

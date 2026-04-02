@@ -1,0 +1,103 @@
+Lecture 2: Experimental Facts of Life
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:15:00] The Experimental Crisis of Classical Physics
+
+Last time we introduced the idea of superposition and the basic framework
+of quantum mechanics. Today we look at the experiments that made quantum
+mechanics necessary. These experiments shattered the classical worldview.
+
+The story begins with blackbody radiation. A blackbody is an idealized
+object that absorbs all electromagnetic radiation falling on it. When heated,
+it emits radiation with a characteristic spectrum that depends only on
+temperature.
+
+Classical physics — specifically the Rayleigh-Jeans law — predicts that the
+energy radiated should increase without limit at high frequencies. This is
+called the ultraviolet catastrophe, and it clearly doesn't happen in nature.
+
+In 1900, Max Planck resolved this by proposing that energy is emitted in
+discrete chunks, or quanta. The energy of each quantum is:
+E = hf
+where h is Planck's constant (6.626 x 10^-34 J·s) and f is the frequency.
+
+This was the first hint that nature is fundamentally discrete at small scales.
+
+[00:15:00 - 00:33:20] Photoelectric Effect
+
+The photoelectric effect was explained by Einstein in 1905 and earned him
+the Nobel Prize. When light shines on a metal surface, electrons are ejected.
+
+Classical prediction: the energy of ejected electrons should increase with
+the intensity (brightness) of the light, and any frequency should work if
+you wait long enough.
+
+Experimental reality:
+1. Below a threshold frequency f0, no electrons are ejected regardless of intensity.
+2. Above f0, electrons are ejected immediately, even at very low intensity.
+3. The kinetic energy of ejected electrons depends on frequency, not intensity.
+4. More intensity means more electrons, not faster electrons.
+
+Einstein's explanation: light comes in packets (photons), each with energy
+E = hf. An electron absorbs one photon. If hf > phi (the work function of
+the metal), the electron escapes with kinetic energy:
+KE = hf - phi
+
+This is direct evidence that light has particle-like properties.
+
+[00:33:20 - 00:53:20] Compton Scattering and Wave-Particle Duality
+
+Arthur Compton (1923) scattered X-rays off electrons and found that the
+scattered X-rays had a longer wavelength than the incident X-rays. This
+wavelength shift depends on the scattering angle.
+
+This can only be explained if X-rays (photons) carry momentum:
+p = h/lambda = hf/c
+
+The Compton scattering experiment treats the interaction as a collision
+between two particles — a photon and an electron — and applies conservation
+of energy and momentum. The shift in wavelength is:
+delta_lambda = (h/mc)(1 - cos theta)
+
+where m is the electron mass and theta is the scattering angle.
+
+So light behaves as a wave (interference, diffraction) and as a particle
+(photoelectric effect, Compton scattering). This is wave-particle duality.
+
+[00:53:20 - 01:20:12] De Broglie Hypothesis and the Uncertainty Principle
+
+In 1924, Louis de Broglie made a bold proposal: if light (traditionally
+a wave) has particle properties, then perhaps matter (traditionally particles)
+has wave properties. He proposed that every particle has an associated wavelength:
+lambda = h/p
+
+where p is the particle's momentum.
+
+This was confirmed experimentally by Davisson and Germer in 1927, who
+observed diffraction of electrons scattered off a nickel crystal. Electrons
+— definitely particles — produced an interference pattern, just like waves.
+
+The electron diffraction experiment is stunning. Fire electrons at a crystal.
+You get a diffraction pattern. This means electrons are waves.
+
+But wait — we also see individual electrons hitting the detector at specific
+points. So electrons are also particles.
+
+The resolution: electrons (and all quantum objects) are neither classical
+waves nor classical particles. They are quantum objects that exhibit
+properties of both, depending on the experiment.
+
+This brings us to Heisenberg's uncertainty principle:
+sigma_x * sigma_p >= hbar/2
+
+You cannot simultaneously know the exact position and exact momentum of a
+particle. This is not a limitation of measurement technology — it is a
+fundamental property of nature.
+
+The uncertainty principle is a direct consequence of wave-particle duality.
+A wave with a well-defined wavelength (definite momentum) is spread out
+over all space (uncertain position). A wave localized to a small region
+(definite position) must be a superposition of many wavelengths (uncertain momentum).
+
+Next time: we introduce the wavefunction as the fundamental mathematical
+object describing a quantum system.

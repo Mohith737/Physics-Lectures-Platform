@@ -1,0 +1,100 @@
+Lecture 4: Expectations, Momentum, and Uncertainty
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:16:40] Ehrenfest's Theorem
+
+How do quantum expectation values relate to classical mechanics? Ehrenfest's
+theorem provides the bridge.
+
+Consider the expectation value of position <x> as a function of time.
+Taking the time derivative and using the Schrodinger equation:
+d<x>/dt = <p>/m
+
+This looks just like the classical relation v = p/m! Similarly:
+d<p>/dt = <-dV/dx>
+
+This looks like Newton's second law F = ma, with force F = -dV/dx.
+
+So expectation values obey classical equations of motion. This is Ehrenfest's
+theorem. But be careful: this does NOT mean quantum mechanics reduces to
+classical mechanics. The expectation value follows the classical path, but
+individual measurements fluctuate around that path.
+
+Ehrenfest's theorem tells us why classical mechanics works for large objects:
+when quantum fluctuations are negligibly small compared to the relevant
+scales, the expectation values (which follow classical trajectories) are
+all that matter.
+
+[00:16:40 - 00:36:40] The Momentum Operator
+
+In quantum mechanics, momentum is represented by an operator:
+p_hat = -i hbar d/dx
+
+Why this particular operator? Several reasons:
+1. The de Broglie relation: a plane wave e^(ikx) has momentum p = hbar k.
+   Applying -i hbar d/dx to e^(ikx) gives hbar k e^(ikx). It works.
+
+2. The commutation relation [x, p] = i hbar. This fundamental relation
+   encodes the uncertainty principle.
+
+To calculate <p>, we use:
+<p> = integral psi*(x) (-i hbar d/dx) psi(x) dx
+
+And <p^2>:
+<p^2> = integral psi*(x) (-hbar^2 d^2/dx^2) psi(x) dx
+
+The variance of momentum is:
+sigma_p^2 = <p^2> - <p>^2
+
+[00:36:40 - 00:56:40] The Uncertainty Principle
+
+Now we can state and prove the uncertainty principle precisely.
+
+For any quantum state psi, define:
+sigma_x = sqrt(<x^2> - <x>^2)   (standard deviation of position)
+sigma_p = sqrt(<p^2> - <p>^2)   (standard deviation of momentum)
+
+The Heisenberg uncertainty principle states:
+sigma_x * sigma_p >= hbar/2
+
+This is not a statement about the clumsiness of measurements. It is a
+mathematical theorem following from the structure of quantum mechanics.
+
+The proof uses the Cauchy-Schwarz inequality and the commutation relation
+[x, p] = i hbar. The key step is:
+
+sigma_x^2 * sigma_p^2 >= (1/2i <[x,p]>)^2 = (hbar/2)^2
+
+The uncertainty principle says: a state with a very well-defined position
+(small sigma_x) must have a large spread in momentum (large sigma_p), and
+vice versa.
+
+[00:56:40 - 01:20:07] Gaussian Wave Packets and Fourier Transforms
+
+Which states minimize the uncertainty product sigma_x * sigma_p = hbar/2?
+These are the Gaussian wave packets:
+
+psi(x) = (2 pi sigma^2)^(-1/4) exp(-(x - x0)^2 / (4 sigma^2)) exp(i k0 x)
+
+This is a Gaussian centered at x0 with width sigma, multiplied by a
+plane wave with wave number k0.
+
+For this state:
+sigma_x = sigma
+sigma_p = hbar / (2 sigma)
+
+And indeed: sigma_x * sigma_p = hbar/2 (the minimum).
+
+Gaussian wave packets are the most "classical" quantum states. They have
+the minimum possible uncertainty.
+
+The Fourier transform connects position-space and momentum-space
+representations:
+phi(k) = (1/sqrt(2pi)) integral psi(x) e^(-ikx) dx
+psi(x) = (1/sqrt(2pi)) integral phi(k) e^(ikx) dk
+
+A narrow function in x-space transforms to a wide function in k-space.
+This is the mathematical origin of the uncertainty principle.
+
+Next time: operators, the eigenvalue problem, and the time-independent
+Schrodinger equation in full generality.

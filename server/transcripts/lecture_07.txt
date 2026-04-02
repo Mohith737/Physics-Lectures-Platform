@@ -1,0 +1,75 @@
+Lecture 7: More on Energy Eigenstates
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:18:20] The Finite Square Well
+
+The finite square well has potential:
+V(x) = -V0 for -a < x < a
+V(x) = 0 otherwise
+
+Unlike the infinite well, the wavefunction does not vanish at the walls.
+Instead, it penetrates into the classically forbidden region (|x| > a),
+where it decays exponentially:
+phi(x) ~ e^(-kappa |x|) for |x| > a
+
+where kappa = sqrt(2m(V0 - |E|)) / hbar.
+
+Key results for the finite well:
+- There is always at least one bound state, no matter how shallow the well.
+- The number of bound states is finite.
+- The wavefunctions extend into the classically forbidden regions.
+- The energies are slightly lower than the corresponding infinite-well energies.
+
+[00:18:20 - 00:38:20] Quantum Tunneling
+
+One of the most striking predictions of quantum mechanics is tunneling:
+a particle can pass through a potential barrier that it classically
+could not surmount.
+
+Consider a potential barrier of height V0 and width L. A particle with
+energy E < V0 approaches from the left. Classically, it would be completely
+reflected. Quantum mechanically, there is a nonzero probability of
+finding it on the other side.
+
+Inside the barrier, the wavefunction decays exponentially:
+phi(x) ~ e^(-kappa x), where kappa = sqrt(2m(V0 - E))/hbar
+
+The transmission probability is approximately:
+T ~ e^(-2 kappa L)
+
+Applications of quantum tunneling:
+- Alpha decay: alpha particles tunnel out of the nucleus.
+- Tunnel diodes: electrons tunnel through thin insulating barriers.
+- Scanning tunneling microscope (STM): images surfaces at atomic resolution.
+- Nuclear fusion in stars: protons tunnel through the Coulomb barrier.
+
+[00:38:20 - 00:58:20] The Delta Function Potential
+
+The delta function potential V(x) = -alpha delta(x) has exactly one
+bound state:
+
+phi(x) = (m alpha / hbar^2)^(1/2) exp(-m alpha |x| / hbar^2)
+
+with energy:
+E = -m alpha^2 / (2 hbar^2)
+
+The delta function potential is useful as a simple model that captures
+the essential physics of bound states with a single parameter.
+
+[00:58:20 - 01:15:54] Introduction to the Harmonic Oscillator
+
+The quantum harmonic oscillator potential is:
+V(x) = (1/2) m omega^2 x^2
+
+Why is it so important? Any smooth potential near a local minimum looks
+like a harmonic oscillator (Taylor expansion to second order).
+
+The energy eigenvalues are:
+E_n = (n + 1/2) hbar omega, n = 0, 1, 2, ...
+
+Key features:
+- Energies are evenly spaced, separated by hbar omega.
+- Ground state energy E_0 = (1/2) hbar omega is not zero (zero-point energy).
+- The zero-point energy is a consequence of the uncertainty principle.
+
+Next time: we solve the harmonic oscillator in detail.

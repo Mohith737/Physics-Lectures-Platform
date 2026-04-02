@@ -1,0 +1,100 @@
+Lecture 1: Introduction to Superposition
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:10:00] Course Overview and Motivation
+
+Welcome to 8.04! This course is about quantum mechanics, one of the most
+successful and surprising theories in all of physics. Over the next semester,
+we will develop the formalism, the intuition, and the computational tools
+you need to understand and use quantum mechanics.
+
+Why do we need quantum mechanics? Classical physics — Newton's laws,
+Maxwell's equations — works brilliantly for everyday objects. But at atomic
+scales, it fails spectacularly. Electrons don't orbit the nucleus like planets
+around the sun. Atoms don't collapse. Matter is stable. And none of that
+can be explained by classical physics.
+
+The key message of quantum mechanics is this: the world is not deterministic
+at the fundamental level. Instead, it is probabilistic. Given complete
+knowledge of a system right now, you cannot predict with certainty what
+will happen next. You can only predict probabilities.
+
+[00:10:00 - 00:30:00] The Principle of Superposition
+
+The central idea we'll explore today is superposition. In classical physics,
+a particle is either here or there. In quantum mechanics, a particle can be
+in a superposition — it can be, in some sense, both here and there at the
+same time.
+
+Let me illustrate with the double-slit experiment. We fire electrons one at
+a time at a barrier with two slits. If we don't look at which slit the
+electron goes through, we get an interference pattern on the screen behind
+the barrier. This is the hallmark of wave behavior.
+
+But here's the strange part: if we place a detector at one of the slits to
+determine which slit the electron passes through, the interference pattern
+disappears. The act of measurement changes the outcome.
+
+This is not a matter of our detectors being clumsy. It is a fundamental
+feature of nature. A quantum system in a superposition of states does not
+have a definite value for the measured property until the measurement is made.
+
+A two-state system is the simplest quantum system. Think of an electron's
+spin: it can be spin-up, spin-down, or any superposition of the two:
+|psi> = alpha |up> + beta |down>
+where alpha and beta are complex numbers called probability amplitudes.
+
+[00:30:00 - 00:50:00] Quantum States and Probability Amplitudes
+
+The state of a quantum system is described by a wavefunction psi. The
+wavefunction is not directly observable. What we can observe are the results
+of measurements, and the probability of any particular result is given by
+the square of the absolute value of the corresponding amplitude:
+
+P(up) = |alpha|^2
+P(down) = |beta|^2
+
+Since probabilities must add to 1, we require:
+|alpha|^2 + |beta|^2 = 1
+
+This is called normalization.
+
+When we make a measurement, the wavefunction "collapses" to one of the
+possible outcomes. Before measurement, the system is genuinely in a
+superposition. After measurement, it is in a definite state. This is the
+measurement postulate of quantum mechanics, and it remains one of the most
+debated aspects of the theory.
+
+The key mathematical objects here are:
+- States (kets): |psi>
+- Amplitudes: complex numbers like alpha, beta
+- Probabilities: |amplitude|^2
+
+[00:50:00 - 01:16:07] Operators and Observables
+
+Physical quantities in quantum mechanics — position, momentum, energy —
+are represented by mathematical objects called operators. An operator acts
+on a state and gives you another state.
+
+The expectation value of an observable A in a state |psi> is:
+<A> = <psi|A|psi>
+
+This tells you the average value you'd get if you measured A on many
+identically prepared systems.
+
+Special states called eigenstates of an operator have a definite value
+for that observable:
+A|a> = a|a>
+
+where a is the eigenvalue (the definite value).
+
+Next lecture, we'll look at the experimental evidence that forced physicists
+to abandon classical mechanics and develop this new framework. We'll cover
+the photoelectric effect, Compton scattering, and electron diffraction.
+
+For now, here's a preview of what's coming: we will study spin-1/2 systems
+in detail. These are the simplest quantum systems, with only two possible
+measurement outcomes, and they beautifully illustrate all the core principles
+of quantum mechanics.
+
+See you next time.

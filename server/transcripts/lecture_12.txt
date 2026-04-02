@@ -1,0 +1,68 @@
+Lecture 12: The Dirac Well and Scattering off the Finite Step
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:18:20] Delta Function Potential: Bound State
+
+The delta function potential V(x) = -alpha delta(x) is an idealization
+of a very deep, very narrow well.
+
+For the bound state (E < 0), the solution that decays at infinity:
+phi(x) = A e^(-kappa|x|), where kappa = sqrt(-2mE)/hbar
+
+The delta function imposes a discontinuity in the derivative at x = 0.
+This gives: kappa = m alpha/hbar^2.
+
+The single bound state energy:
+E = -m alpha^2 / (2 hbar^2)
+
+The normalized wavefunction:
+phi(x) = sqrt(m alpha / hbar^2) exp(-m alpha |x| / hbar^2)
+
+There is exactly one bound state, regardless of the value of alpha.
+
+[00:18:20 - 00:38:20] Delta Function: Scattering States
+
+For E > 0, consider a particle incident from the left.
+For x < 0: phi(x) = A e^(ikx) + B e^(-ikx)  (incident + reflected)
+For x > 0: phi(x) = C e^(ikx)  (transmitted)
+
+Solving the boundary conditions:
+R = |B/A|^2 = 1 / (1 + 2 hbar^2 E / (m alpha^2))
+T = |C/A|^2 = 1 / (1 + m alpha^2 / (2 hbar^2 E))
+
+R + T = 1 (probability conserved).
+At low energies: mostly reflected. At high energies: mostly transmitted.
+
+[00:38:20 - 01:01:40] Scattering off a Finite Potential Step
+
+V(x) = 0 for x < 0, V(x) = V_0 for x > 0.
+
+Case 1: E > V_0 (enough energy to classically pass)
+R = |(k - k')/(k + k')|^2
+where k = sqrt(2mE)/hbar and k' = sqrt(2m(E - V_0))/hbar.
+
+Surprisingly, even when E > V_0, there is partial reflection (R > 0).
+This has no classical analog.
+
+Case 2: E < V_0 (classically reflected)
+The wavefunction penetrates the step but decays exponentially.
+R = 1 (total reflection), but the particle briefly enters the
+forbidden region.
+
+[01:01:40 - 01:23:48] Quantum Tunneling Through a Barrier
+
+For a barrier of height V_0 and width L with E < V_0:
+T ~ (16 E(V_0 - E)/V_0^2) e^(-2 kappa L)
+
+The exponential factor dominates. Tunneling probability decreases
+exponentially with barrier width and sqrt(V_0 - E).
+
+Applications:
+1. Alpha decay: explains the enormous range of half-lives.
+2. STM: exponential sensitivity to gap distance enables atomic resolution.
+3. Nuclear fusion in stars: protons tunnel through Coulomb repulsion.
+4. Josephson junctions: Cooper pairs tunnel through insulating barriers.
+
+This concludes our survey of one-dimensional quantum mechanics. We have
+developed the complete framework: the Schrodinger equation, operators,
+the uncertainty principle, energy eigenstates, tunneling, and scattering.

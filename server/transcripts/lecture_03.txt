@@ -1,0 +1,102 @@
+Lecture 3: The Wave Function
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:15:00] The Wavefunction as the Quantum State
+
+Today we formalize the ideas from the first two lectures. The central
+object in quantum mechanics is the wavefunction, denoted psi(x, t).
+
+What is the wavefunction? It is a complex-valued function that contains
+all the information about a quantum system. You cannot directly observe
+the wavefunction, but you can extract observable predictions from it.
+
+The probability interpretation (due to Max Born): the probability of
+finding a particle between positions x and x + dx at time t is:
+P(x, t) dx = |psi(x, t)|^2 dx
+
+The quantity |psi(x, t)|^2 is the probability density. It tells you how
+likely you are to find the particle at each position.
+
+Key properties of the wavefunction:
+- It is complex-valued (not directly observable).
+- |psi|^2 gives the probability density (observable).
+- It must be normalizable: the total probability must equal 1.
+
+[00:15:00 - 00:33:20] Normalization and Expectation Values
+
+Since |psi(x)|^2 is a probability density, the total probability of finding
+the particle somewhere must be 1:
+
+integral from -infinity to +infinity of |psi(x, t)|^2 dx = 1
+
+This is the normalization condition.
+
+The expectation value of position is the average position you'd measure
+over many trials:
+<x> = integral of x |psi(x)|^2 dx
+
+Similarly, the expectation value of any function of position f(x) is:
+<f(x)> = integral of f(x) |psi(x)|^2 dx
+
+For momentum, things are more subtle. The momentum operator in quantum
+mechanics is:
+p_hat = -i hbar d/dx
+
+So the expectation value of momentum is:
+<p> = integral of psi*(x) (-i hbar d/dx) psi(x) dx
+
+Note: we don't just multiply by p inside the integral. We must use the
+operator. This is a fundamental difference from classical mechanics.
+
+[00:33:20 - 00:53:20] The Schrodinger Equation
+
+The Schrodinger equation tells us how the wavefunction evolves in time.
+It is the quantum analog of Newton's second law, F = ma.
+
+The time-dependent Schrodinger equation is:
+i hbar (d psi/dt) = H psi
+
+where H is the Hamiltonian operator, representing the total energy:
+H = p^2/(2m) + V(x) = -(hbar^2)/(2m) d^2/dx^2 + V(x)
+
+This is a first-order differential equation in time and second-order in
+space. Given the wavefunction at time t = 0, the Schrodinger equation
+determines the wavefunction at all future times.
+
+Important: the Schrodinger equation is deterministic. The wavefunction
+evolves smoothly and predictably. Randomness enters only when we make a
+measurement.
+
+[00:53:20 - 01:17:55] Separation of Variables and Stationary States
+
+We can solve the Schrodinger equation using separation of variables.
+Assume the solution has the form:
+psi(x, t) = phi(x) f(t)
+
+Substituting into the Schrodinger equation and dividing by psi(x, t):
+i hbar f'(t)/f(t) = H phi(x) / phi(x) = E (a constant)
+
+The time part gives:
+f(t) = e^(-iEt/hbar)
+
+The spatial part gives the time-independent Schrodinger equation:
+H phi(x) = E phi(x)
+or equivalently:
+-(hbar^2)/(2m) d^2 phi/dx^2 + V(x) phi(x) = E phi(x)
+
+This is an eigenvalue equation. E is the energy eigenvalue, and phi(x)
+is the energy eigenfunction.
+
+Solutions of this form are called stationary states because their
+probability density |psi(x, t)|^2 = |phi(x)|^2 is time-independent.
+The probability distribution doesn't change in time.
+
+The general solution to the Schrodinger equation is a superposition of
+stationary states:
+psi(x, t) = sum_n c_n phi_n(x) e^(-iE_n t/hbar)
+
+where the c_n are complex coefficients determined by the initial condition
+psi(x, 0).
+
+Next time: we'll explore expectation values in more detail, study the
+momentum operator, and derive the uncertainty principle mathematically.

@@ -1,0 +1,63 @@
+Lecture 11: Dispersion of the Gaussian and the Finite Well
+MIT 8.04 Quantum Physics I — Spring 2013, Prof. Allan Adams
+
+[00:00:00 - 00:18:20] Time Evolution of a Gaussian Wave Packet
+
+A Gaussian wave packet at t = 0:
+psi(x, 0) = (2 pi sigma_0^2)^(-1/4) exp(-(x - x_0)^2 / (4 sigma_0^2)) exp(i k_0 x)
+
+For a free particle, each momentum component evolves with its own phase.
+The result: the Gaussian remains Gaussian, but its width grows:
+sigma(t) = sigma_0 sqrt(1 + (hbar t / (2 m sigma_0^2))^2)
+
+Key observations:
+- The center moves at the group velocity v_g = p_0/m.
+- The width increases monotonically — the packet spreads.
+- A narrower initial packet spreads faster (uncertainty principle).
+
+For macroscopic objects, spreading is negligible. For electrons at
+nanometer scales, spreading is very rapid.
+
+[00:18:20 - 00:38:20] Group Velocity vs Phase Velocity
+
+Phase velocity: v_phase = omega/k
+Group velocity: v_group = d omega / dk
+
+For a free particle: v_group = p/m (classical velocity), while
+v_phase = p/(2m) (half the classical velocity).
+
+The dispersion relation omega(k) determines how different momentum
+components accumulate phase at different rates. This is why the wave
+packet spreads.
+
+For light in vacuum, omega = ck (linear), so no dispersion, no spreading.
+For massive particles, omega = hbar k^2/(2m) (quadratic), causing dispersion.
+
+[00:38:20 - 00:58:20] The Finite Square Well: Bound States
+
+V(x) = -V_0 for |x| < a, V(x) = 0 for |x| > a.
+
+For bound states, define:
+k = sqrt(2m(V_0 + E)) / hbar  (inside)
+kappa = sqrt(-2mE) / hbar  (outside)
+
+Matching boundary conditions at x = a gives transcendental equations:
+Even solutions: k tan(ka) = kappa
+Odd solutions: -k cot(ka) = kappa
+
+The number of bound states depends on the strength parameter
+z_0 = a sqrt(2mV_0) / hbar.
+
+[00:58:20 - 01:21:05] Penetration into the Forbidden Region
+
+The penetration depth: delta = 1/kappa = hbar / sqrt(2m|E|)
+
+For deep bound states, penetration is small. For weakly bound states,
+penetration is large. In the limit V_0 -> infinity, we recover the
+infinite square well where the wavefunction vanishes at the walls.
+
+The penetration into the classically forbidden region is directly
+related to quantum tunneling — the wavefunction is nonzero where a
+classical particle cannot exist.
+
+Next time: the delta function potential and scattering off a potential step.
